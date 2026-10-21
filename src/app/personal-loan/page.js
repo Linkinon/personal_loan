@@ -3,6 +3,16 @@ const CTA_URL =
 
 const HERO_IMAGE = "/elt-pl.jpeg";
 
+  const reasons = [
+    ['Credit Cards', 'Consolidate high-interest balances'],
+    ['Debt Payoff', 'Replace multiple monthly payments'],
+    ['Home Repairs', 'Roof, bath, windows and repairs'],
+    ['Auto Costs', 'Repairs, replacement and other costs'],
+    ['Medical Bills', 'Planned or unexpected expenses'],
+    ['Major Expenses', 'Moving, purchases and other needs'],
+  ];
+
+
 /* =========================================================
    ICONS
 ========================================================= */
@@ -143,16 +153,13 @@ function HeroCTA() {
           sm:py-[18px]
 
           lg:px-8
-          lg:py-[20px]
+          lg:py-[10px]
         "
       >
         <div className="flex flex-col">
-          <span className="text-[9px] font-black uppercase tracking-[0.16em] text-white/75 sm:text-[10px]">
-            Check your available options
-          </span>
 
-          <span className="mt-1 text-[20px] font-black uppercase leading-none tracking-[-0.02em] sm:text-[23px] lg:text-[27px]">
-            Check For Options
+          <span className="mt-1 text-[20px] font-bold uppercase leading-none tracking-[-0.02em] sm:text-[23px] lg:text-[27px]">
+            Check Loan Options Up To $5,000
           </span>
         </div>
 
@@ -250,15 +257,6 @@ function DesktopLargeCard() {
           </div>
         </div>
 
-        <div className="text-right">
-          <div className="text-[8px] font-black uppercase tracking-[0.15em] text-[#8997a3]">
-            Due
-          </div>
-
-          <div className="mt-1 text-[12px] font-black text-[#f04d27]">
-            Aug 25
-          </div>
-        </div>
       </div>
     </div>
   );
@@ -348,11 +346,11 @@ function DesktopHeroComposition() {
           Three balances. Three due dates.
         </div>
 
-        <h2 className="mt-2 text-[31px] font-black leading-[1.03] tracking-[-0.03em] text-white">
+        {/* <h2 className="mt-2 text-[31px] font-black leading-[1.03] tracking-[-0.03em] text-white">
           One month can get
           <br />
           crowded fast.
-        </h2>
+        </h2> */}
       </div>
 
       {/* CARDS */}
@@ -570,29 +568,33 @@ function MobileHeroComposition() {
 export default function Page() {
   return (
     <main
-      className="min-h-screen bg-[#e8ecee]"
+      className="min-h-screen bg-[#0d4566]"
       style={{
         fontFamily: "Arial, Helvetica, sans-serif",
       }}
     >
       {/* UPDATE BAR */}
       <div className="bg-[#b30707] text-white">
-        <div className="mx-auto max-w-[1080px] px-4 py-[7px] text-center text-[11px] font-bold">
+        <div className="mx-auto max-w-[900px] px-4 py-[7px] text-center text-[11px] font-bold">
           Updated: Today
         </div>
       </div>
 
       {/* PAGE WRAPPER */}
-      <div className="mx-auto max-w-[1080px] overflow-hidden bg-white shadow-[0_12px_36px_rgba(12,39,56,.11)]">
+      <div className="mx-auto max-w-[900px] overflow-hidden  ">
         {/* HERO */}
         <section className="bg-[#0d4566] px-2 pb-5 pt-5 text-white sm:px-5 sm:pb-7 sm:pt-7 lg:px-8">
           <div className="mx-auto max-w-[1010px]">
             {/* PAGE HEADING */}
             <div className="text-center">
 
-              <h1 className="mx-auto max-w-[790px] text-[25px] font-bold leading-[1.04] tracking-[-0.035em] sm:text-[32px] lg:text-[38px]">
-                Need Help With Debt or Unexpected Expenses? You May Qualify for a Loan.
-              </h1>
+              <h1 className="mx-auto max-w-[760px] text-center font-sans text-[24px] font-black uppercase leading-[1.03] tracking-[-0.025em] sm:text-[46px]">
+            <span className="text-[#ffd047]">AMERICANS:</span>{' '}
+            Credit Card Debt, Big Bills Or A{' '}
+            <span className="text-[#ff684d]">Major Expense?</span>{' '}
+            Check Personal Loan Options Up To{' '}
+            <span className="text-[#ffd047]">$5000 Today.</span>
+          </h1>
 
             </div>
 
@@ -612,12 +614,27 @@ export default function Page() {
             </p>
 
             <p className="mx-auto mt-3 max-w-[960px] text-center text-[12px] leading-5 text-white/85 sm:text-[14px] sm:leading-6 lg:text-[13px]">
-              Americans are being awarded loans up to $40,000 to level up their finances after the recent financial hardship. The cash will be deposited directly into your account the next day. Check how much you are eligible to receive on the next page!
+              Americans are checking personal loan options to handle expensive balances, major purchases and unexpected costs. See what options may be available before adding more revolving debt.
               <br />
-              This is part of a 2024 Hardship Recovery Plan to help Americans recover from the recent unstable economy
-              <br />
-              It costs nothing to check and only takes around 60 seconds. Tap the button below to get started:
+              Compare options for credit card consolidation, debt payoff, home repairs, car costs, medical bills, moving, major purchases and other real expenses before putting another large balance on a credit card.
             </p>
+
+            <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-8 sm:grid-cols-3 sm:gap-3">
+            {reasons.map(([title, copy]) => (
+              <div
+                key={title}
+                className="rounded-lg border border-white/10 bg-white/[0.06] p-3 sm:p-4"
+              >
+                <div className="text-[13px] font-bold sm:text-[14px]">
+                  {title}
+                </div>
+
+                <div className="mt-1 text-[11px] leading-4 text-[#bcd0dc] sm:text-[12px]">
+                  {copy}
+                </div>
+              </div>
+            ))}
+          </div>
           </div>
         </section>
 
