@@ -159,7 +159,7 @@ function HeroCTA() {
         <div className="flex flex-col">
 
           <span className="mt-1 text-[20px] font-bold uppercase leading-none tracking-[-0.02em] sm:text-[23px] lg:text-[27px]">
-            Check Loan Options Up To $5,000
+            Check Loan Options Up To $20,000
           </span>
         </div>
 
@@ -593,7 +593,7 @@ export default function Page() {
             Credit Card Debt, Big Bills Or A{' '}
             <span className="text-[#ff684d]">Major Expense?</span>{' '}
             Check Personal Loan Options Up To{' '}
-            <span className="text-[#ffd047]">$5000 Today.</span>
+            <span className="text-[#ffd047]">$20,000 Today.</span>
           </h1>
 
             </div>
